@@ -1,0 +1,119 @@
+.form-control {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  padding: 10px 0px !important;
+}
+
+.dropdown {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: baseline !important;
+  padding: 10px 0px !important;
+}
+
+.label {
+  margin-right: 16px;
+  min-width: 150px;
+  color: black !important;
+}
+
+.svg-icon {
+  margin: 0px 5px !important;
+  stroke: rgb(255, 255, 255);
+  stroke-width: 1px;
+  color: #fff !important;
+}
+
+.border {
+  border: 3px solid #385d89 !important;
+  border-radius: 5px !important;
+}
+
+.btn {
+  background-color: #4f81bc !important;
+  border: 3px solid #385d89 !important;
+  border-radius: 10px !important;
+  color: white !important;
+  padding: 5px 140px !important;
+  font-size: 20px !important;
+  margin: 20px 0px !important;
+  text-transform: capitalize !important;
+}
+
+.btn-disabled {
+  opacity: 0.5;
+  background-color: #4f81bc !important;
+  border: 3px solid #385d89 !important;
+  border-radius: 10px !important;
+  color: white !important;
+  padding: 5px 140px !important;
+  font-size: 20px !important;
+  margin: 20px 0px !important;
+  text-transform: capitalize !important;
+}
+
+.add-btn {
+  width: 100%;
+  max-width: 300px;
+  margin-left: 166px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submit-btn {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+
+  max-width: 900px;
+  margin-left: auto;
+}
+
+.table-action {
+  color: #ff0104;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* form  */
+@media (max-width: 768px) {
+  .form-control,
+  .dropdown {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .label {
+    margin-bottom: 5px;
+  }
+
+  .btn,
+  .btn-disabled {
+    width: 100% !important;
+    padding: 10px !important;
+  }
+
+  .add-btn,
+  .submit-btn {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+}
+/* btn*/
+@media (max-width: 768px) {
+  .add-btn {
+    margin-left: 0 !important;
+    max-width: 100% !important;
+    justify-content: center !important;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+}
